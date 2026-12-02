@@ -44,7 +44,7 @@ There is no push server, so an alert from your people reaches you while Project 
 
 ### Is my alert guaranteed to arrive?
 
-No. The app is not an emergency service. If you are in danger, call your local emergency number first. Texts need mobile signal. App messages need internet and at least one working relay. A flat battery can stop everything. Before you rely on the app, send one alert to a person you trust and check it reaches them.
+No. The app is not an emergency service. If you are in danger, call your local emergency number first. Texts need mobile signal. App messages need internet and at least one working relay. A flat battery can stop everything. Before you rely on the app, tell a person you trust that you are sending a test, then send them one alert and check it reaches them.
 
 ### Can the app record when I send an alert?
 
