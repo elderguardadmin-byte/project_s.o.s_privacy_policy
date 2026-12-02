@@ -4,7 +4,7 @@ Project S.O.S is made by Upton Software Ltd. Liability Company.
 
 ## What the app does
 
-Hold the red SOS button and the app sends your location, the emergency type and your details to the people you chose for that emergency. It sends them two ways at once: as a text message from your phone, and as an encrypted app message to people who also use the app.
+Hold the red SOS button and the app sends your location, the emergency type and your details to the people you chose for that emergency. It sends them two ways. An encrypted app message goes at once to people who also use the app. A text message opens on your phone, already written, and goes when you tap Send.
 
 The app does not call 911, 999, 112 or any other emergency service. If you are in danger, call your local emergency number.
 
@@ -28,7 +28,7 @@ No. Anyone with a phone number gets the text. People who also have the app get t
 
 ### What happens if I lose my phone?
 
-Everything is stored on the phone, so Upton Software Ltd. Liability Company cannot restore it for you. To be ready, go to Settings, then Backup, and save a backup file somewhere safe, such as your computer or a cloud drive. The file is locked with a passphrase you choose. Keep the passphrase too. The company cannot recover it.
+Everything is stored on the phone, so Upton Software Ltd. Liability Company cannot restore it for you. To be ready, go to Settings, then Data, then Backup, and save a backup file somewhere safe, such as your computer or a cloud drive. The file is locked with a passphrase you choose. Keep the passphrase too. The company cannot recover it.
 
 On a new phone, install the app and choose "Restore from a backup instead". If your backup includes your code, your people will still recognise you. If it does not, send them your new code so they can add you again.
 
@@ -36,11 +36,15 @@ Anyone with your backup file and its passphrase could send alerts as you. Keep b
 
 ### What are relays?
 
-Relays are public servers run by other people. They pass on your encrypted app messages. Upton Software Ltd. Liability Company does not run them. They cannot read your messages, but they can see your IP address, when you send, and the app code of the person you send to. You can change the list of relays in Settings, then Relays. Texts do not use relays.
+Relays are public servers run by other people. They pass on your encrypted app messages. Upton Software Ltd. Liability Company does not run them. They cannot read your messages, but they can see your IP address, when you send, and the app code of the person you send to. You can change the list of relays in Settings, then Connections, then Relays. Texts do not use relays.
+
+### Do I get alerts when the app is closed?
+
+There is no push server, so an alert from your people reaches you while Project S.O.S is running on your phone. Keep the app running if you are expecting one.
 
 ### Is my alert guaranteed to arrive?
 
-No. The app is not an emergency service. If you are in danger, call your local emergency number first. Texts need mobile signal. App messages need internet and at least one working relay. A flat battery can stop everything. Try a test alert with your people so you know how it works for you.
+No. The app is not an emergency service. If you are in danger, call your local emergency number first. Texts need mobile signal. App messages need internet and at least one working relay. A flat battery can stop everything. Before you rely on the app, tell a person you trust that you are sending a test, then send them one alert and check it reaches them.
 
 ### Can the app record when I send an alert?
 
@@ -86,6 +90,8 @@ In the UK and EU you may have 14 days to cancel. Apple lets you ask through repo
 
 ## Contact
 
-Email elderguardadmin@elderguard.info. Please tell Upton Software Ltd. Liability Company your phone model and system version, and what you were trying to do. Do not send the company your backup file, passphrase or the contents of an alert.
+Upton Software Ltd. Liability Company, 8735 Dunwoody Place, Atlanta, GA 30350, USA.
+
+Email elderguardadmin@elderguard.info. Phone +1 770-275-1992. Please tell Upton Software Ltd. Liability Company your phone model and system version, and what you were trying to do. Do not send the company your backup file, passphrase or the contents of an alert.
 
 Privacy policy and terms of use: https://elderguardadmin-byte.github.io/project_s.o.s_privacy_policy/
