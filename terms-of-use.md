@@ -20,7 +20,7 @@ Crash and fall detection is not a certified safety or medical device. It can mis
 
 The same limits apply to answers, trips, requests, "Tell them I'm safe", the volume button trigger and answering calls during an alert. A request to another phone reaches it only when that phone's app is open or an alert is running there, and may never arrive. The volume button trigger can stop working if the phone or the system ends the app.
 
-Send a practice alert (Settings, Send a practice alert) to the people you trust before you rely on the app, and send another after you change your phone or settings.
+Send a practice alert (Settings, Alerts, Send a practice alert) to the people you trust before you rely on the app, and send another after you change your phone or settings.
 
 ## 3. Your licence
 
