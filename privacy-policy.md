@@ -2,7 +2,7 @@
 
 Project S.O.S, by Upton Software Ltd. Liability Company
 
-Effective date: 3 November 2026
+Effective date: 3 December 2026
 
 This policy covers the Project S.O.S app on iPhone, iPad and Android. It says the same as the "Privacy and terms" screen inside the app, with more detail. A copy is published at https://elderguardadmin-byte.github.io/project_s.o.s_privacy_policy/.
 
@@ -10,7 +10,7 @@ This policy covers the Project S.O.S app on iPhone, iPad and Android. It says th
 
 The app sends nothing to Upton Software Ltd. Liability Company. The company has no servers, no accounts, no analytics and no ads. The company never sees your alerts, your people, your recordings or your location.
 
-What you put in the app stays on your device, encrypted. It leaves your device only when you send it, or when a person you allowed asks for your location. It goes only to the people and services you choose.
+What you put in the app stays on your device, encrypted. It leaves your device only when you send it, when an alert you set up goes off, or when a person you allowed asks for your location. The app also sends short notes by itself, sealed like your other app messages: to someone who sent you an alert or a practice, that it arrived and, for an alert, that you saw it; and to one of your people who asked your phone for something, what happened to the request. It goes only to the people and services you choose.
 
 ## Who makes the app
 
@@ -38,11 +38,12 @@ Everything you put in the app stays on your device. That includes your name, you
 - trips your people share with you, kept until 24 hours after the time they expected to arrive;
 - what each person may ask your phone for (both off by default), the requests you sent and the notices about requests you received;
 - sound recordings you start without an alert, and what dashcam mode keeps;
+- while an alert is running, what it needs to go on if the app is stopped or the phone restarts (who it goes to, what was last sent and what still has to go), deleted when the alert ends, never put in a backup you save, and deleted with everything else by a panic wipe;
 - the person whose calls are answered during an alert (Android), the car you chose for dashcam mode, your volume button pattern and your home screen icon choice.
 
 The alert history is a log of the alerts you sent and received: the emergency type, the times, who it went to or came from, whether it was delivered and seen, the answers, the location trail, any recordings and your own notes. Sound recordings made without an alert are listed there too, marked "No alert was sent". It is kept for 1 year unless you change that in Settings, Data, Alert history (forever, 1 year, 90 days or 30 days). Alerts that still have recordings are kept until you delete them.
 
-Quick triggers are the one exception to "encrypted by the app". So that the widget, the quick settings tile, the app icon shortcut, Siri or Google Assistant and your watch can show the right words without opening the app's database, the app keeps a small list in the device's own app storage: which quick triggers are on and which emergency type each sends, and the names of your emergency types only while Siri or Google Assistant is on or you chose "Show the emergency name". It holds no people, phone numbers, messages or locations. It is protected by your device's own encryption, not by the app's key, and it is not included in device or cloud backups. On Android, "Start dashcam in my car" keeps the Bluetooth name of the car you chose in the same kind of app storage, so the phone can offer dashcam mode when the car connects while the app is closed. By default the widget, the lock screen, the tile and the app icon shortcut just say "Quick alert", so someone holding your phone cannot see what your emergency types are. You can turn each quick trigger off, or choose to show the names, in Settings, Triggers, Quick triggers.
+Quick triggers are the one exception to "encrypted by the app". So that the widget, the quick settings tile, the app icon shortcut and Siri or Google Assistant can show the right words without opening the app's database, the app keeps a small list in the device's own app storage: which quick triggers are on and which emergency type each sends, and the names of your emergency types only while Siri or Google Assistant is on or you chose "Show the emergency name". It holds no people, phone numbers, messages or locations. It is protected by your device's own encryption, not by the app's key, and it is not included in device or cloud backups. On Android, "Start dashcam in my car" keeps the Bluetooth name of the car you chose in the same kind of app storage, so the phone can offer dashcam mode when the car connects while the app is closed. By default the widget, the lock screen, the tile and the app icon shortcut just say "Quick alert", so someone holding your phone cannot see what your emergency types are. You can turn each quick trigger off, or choose to show the names, in Settings, Triggers, Quick triggers.
 
 It is all stored encrypted. The database is locked with a random key held in your device's secure keystore (the Keychain on iPhone and iPad, the Keystore on Android). Each recording is encrypted with its own key. A recording is written in short pieces; each piece is encrypted as soon as it is finished and the unencrypted copy is deleted. If the app is stopped while recording, the unfinished piece is encrypted and filed with its own alert the next time the app opens.
 
@@ -70,7 +71,7 @@ The fake call and blank screen are shown by the app on your phone. They send not
 
 ## What leaves your device, and who gets it
 
-Data leaves your device only when you send an alert, a note, a trip, an answer or a request, stream, upload or share something, or when a person you allowed asks for your location. It goes only to the people and services you chose. Upton Software Ltd. Liability Company is not one of them.
+Data leaves your device only when you send an alert, a note, a trip, an answer or a request, stream, upload or share something, when an alert you set up goes off (a check-in timer you did not check in to, crash or fall detection, or a low battery alert), or when a person you allowed asks for your location. The app also sends, by itself, the short notes described above: that an alert or practice sent to you arrived, that you saw an alert, and the answer to a request from one of your people (for example, that it is not allowed). Sealed messages your phone carries for other people, if you agreed to that, are described under "Nearby delivery". It goes only to the people and services you chose. Upton Software Ltd. Liability Company is not one of them.
 
 An alert holds what you set up for that emergency type. That can include your name, the emergency type, your location, your phone's battery level, a check-in timer note and the time it was due, a note that you may be under duress, a link to your live stream and any details you filled in, such as medical notes.
 
@@ -80,12 +81,13 @@ Other things can go to your people, in the same two ways, when you choose them:
 - **Live location.** During an alert, "Share live location" sends your location to the alert's people every so often. Each emergency type sets whether it starts on; you can turn it on or off during the alert.
 - **"Tell them I'm safe".** If an alert was left on, this sends an end message by text and app message, with your name, your phone number if you added one, the alert's title and the last location the alert had.
 - **Trips.** With a check-in timer you can "Tell them now": where you are going, when you expect to arrive, your note and, if that emergency type sends location, where you are. It goes by app message, and by text to people who do not have the app (with a maps link if location is included). They get another message when you extend, check in or cancel.
+- **Practice alerts.** "Send a practice alert" in Settings sends the people you pick a message that says it is only a test: by app message to people who have the app, and by text to people with a phone number. The app message holds only when it was sent; their app shows the name they saved for you. The text holds your name and the time you sent it. It carries no location or details, records nothing and is not kept in your alert history. Their app tells yours when the practice arrives and when they tap "Got it".
 - **Answers.** When someone sends you an alert, you can answer "On my way", "I'm calling you" or "I can't come". The answer goes to them by app message. "On my way" also goes by text if they have a phone number.
 - **Requests.** You can let a person ask your phone where you are, or ask it to record. Both are off by default and set for each person. Requests come only by app message, never by text. If you allowed it, your phone answers a location request by sending your location to that person by app message. A request to record starts your alert's recording only while an alert is running; otherwise the app asks you, and nothing records without you. Each time, your phone shows you a notice and a notification, except while an alert you ended with your duress PIN is still running.
 
 ### Text messages
 
-When you send an alert, the app opens your messaging app with a text already written. You tap Send.
+When you send an alert, the app opens your messaging app with a text already written. You tap Send. On iPhone and iPad, if the text cannot be written in for you, the app copies it so you can paste it into Messages. The copy stays on this phone and is removed after 10 minutes, or at once if Messages does not open.
 
 The text goes from your own phone number through your mobile carrier, like any other text. Text messages are not encrypted. Your carrier, and anyone who can read the recipient's phone, can read it. Your carrier's own privacy policy applies.
 
@@ -113,7 +115,7 @@ Each link opens in your own web browser, never inside the app, and that website'
 
 ### Encrypted app messages
 
-Alerts to people who also use the app are sent as encrypted app messages as well. While an alert is running, the app also sends location updates to the same people this way. Answers, trips, requests and their replies, and "Tell them I'm safe" use the same encrypted app messages. Messages are encrypted on your device so that only the person you sent them to can open them. They travel through public relays on the Nostr network.
+Alerts to people who also use the app are sent as encrypted app messages as well. While an alert is running, the app also sends location updates to the same people this way. If no relay takes an app message during an alert (for example when there is no signal), the app sends it again by itself until it goes or the alert ends. Text messages and emails are never sent again without your tap. Answers, trips, requests and their replies, practice alerts, and "Tell them I'm safe" use the same encrypted app messages. Messages are encrypted on your device so that only the person you sent them to can open them. They travel through public relays on the Nostr network.
 
 Relays are run by third parties, not by Upton Software Ltd. Liability Company. The company has no contract with them. You can see and change the list of relays in the app's settings.
 
@@ -125,7 +127,7 @@ A relay cannot read your message. It cannot see who sent it, the emergency type,
 - roughly when the message was sent, and its padded size
 - that several messages came from the same IP address at the same time, which can link the people who got one alert
 
-The app also checks the relays for alerts sent to you. When it does, the relays see your IP address and your own public key.
+The app also checks the relays for alerts sent to you. It does this while the app is open and, unless you turn off "Alerts with the app closed" in Settings, also in the background: on Android about every 15 minutes when the phone is online (Android chooses the exact time), and on iPhone and iPad only when the system allows it. When it does, the relays see your IP address and your own public key. When an alert reaches you, your app tells the sender's app that it arrived, and later that you saw it, by encrypted app message.
 
 Each relay operator has their own policies, and some keep messages for a time. Relays can be in any country.
 
@@ -143,7 +145,7 @@ It is not a certified safety or medical device. It can miss a real crash or fall
 
 ### Your watch
 
-If you turn on the watch trigger, holding SOS on your watch sends a short "start" message to your phone. On Apple Watch this goes over Apple's WatchConnectivity link between your watch and your phone. On Wear OS it goes through Google Play services on your phone and watch, which can pass it through Google's network when the two are not connected directly. The message holds no location, people or details. The phone then shows its usual countdown and sends the alert itself.
+This version of the app has no watch app and no watch trigger.
 
 ### Live streams, uploads and recordings
 
@@ -172,16 +174,16 @@ The people you add, and anyone you record, have their own privacy rights. Add on
 The app asks for each permission only when you use the feature that needs it. You can say no and still use the rest of the app.
 
 - Location: to add where you are to an alert. It is read while an alert is running, while a check-in timer is running (so the alert can carry your last known location if you do not check in, and a trip can say where you are), once when a low battery alert is sent, and, as its last known location, when the traffic stop rights card is shown (to pick the area on your device, not saved or sent), when you save a note, and when you start a sound recording without an alert (kept with the note or recording on your device). It is also read when a person you allowed asks where you are, and then sent only to that person. On Android, if you leave the app during an alert, location updates carry on until you end the alert, and a notification shows while they do. It is not read at any other time.
-- Notifications: to remind you before a check-in timer runs out (5 minutes and 1 minute before, and when it is due), and to tell you when a person asked your phone for your location or a recording. On Android they are also used for the recording, sound recording, dashcam, volume button and crash or fall detection notices, and to offer dashcam mode when your car connects. Reminders are made on your device. They do not go through Upton Software Ltd. Liability Company or any server.
+- Notifications: to remind you before a check-in timer runs out (5 minutes and 1 minute before, and when it is due), to tell you when a person asked your phone for your location or a recording, and to show an alert from your people that arrives while the app is closed. On Android they are also used for the recording, sound recording, dashcam, volume button and crash or fall detection notices, and to offer dashcam mode when your car connects. Reminders are made on your device. They do not go through Upton Software Ltd. Liability Company or any server.
 - Alarms and reminders (Android): so a check-in timer goes off on time, even if the app is closed or the phone restarted. Without it, Android may run the timer late.
 - Camera: to scan a person's QR code, to record or stream video during an alert if you turn that on, and for dashcam mode with video.
-- Microphone: to record sound during an alert if you turn that on, when you start "Record sound only", and for dashcam mode. If you leave the app while it records, sound keeps recording until you stop it (or end the alert). On Android, phone video keeps recording too. On iPhone and iPad, phone video switches to sound only while the app is out of view, because iOS does not allow it.
+- Microphone: to record sound during an alert if you turn that on, when you start "Record sound only", and for dashcam mode. If you leave the app while it records, sound keeps recording until you stop it (or end the alert). On Android, phone video keeps recording too. On iPhone and iPad, phone video switches to sound only while the app is out of view, because iOS does not allow it. If the app is stopped while an alert records and you open it again within 15 minutes, the recording starts again by itself; after that, it does not start by itself.
 - Bluetooth (on Android, "Nearby devices"): to start a camera or trigger button when you send an alert, if you turn on nearby delivery, to pass your encrypted alert to phones close by, and, for "Start dashcam in my car", to list the phone's paired devices and notice when your car connects. It does not scan for that.
 - Phone, Contacts and caller ID and spam app (Android only): for "Answer calls during an alert", if you turn it on. See "Answering calls during an alert" above.
 - Volume buttons: no permission. On Android, while you have armed the volume button trigger, a notification shows that it is ready. On iPhone and iPad it works only while the app is open on screen.
 - Motion sensors: for crash and fall detection, if you turn it on. On Android, while detection is on and the app is closed, a notification shows that it is watching.
 - Local network: to reach cameras, triggers and servers you set up on your own network.
-- Photos (save only): to save recordings to your photo library when you ask.
+- Photos (save only): this version does not ask for it and does not save anything to your photo library.
 - Internet: to send encrypted app messages through relays, and for streams and uploads you set up.
 
 ## Things Upton Software Ltd. Liability Company does not do

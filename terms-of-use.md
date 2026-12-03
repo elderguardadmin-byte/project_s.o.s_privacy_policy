@@ -2,7 +2,7 @@
 
 Project S.O.S, by Upton Software Ltd. Liability Company
 
-Effective date: 3 November 2026
+Effective date: 3 December 2026
 
 These terms are the agreement between you and Upton Software Ltd. Liability Company for the Project S.O.S app. Please read them. They are short. A copy is published at https://elderguardadmin-byte.github.io/project_s.o.s_privacy_policy/.
 
@@ -20,7 +20,7 @@ Crash and fall detection is not a certified safety or medical device. It can mis
 
 The same limits apply to answers, trips, requests, "Tell them I'm safe", the volume button trigger and answering calls during an alert. A request to another phone reaches it only when that phone's app is open or an alert is running there, and may never arrive. The volume button trigger can stop working if the phone or the system ends the app.
 
-Send a test alert to the people you trust before you rely on the app, and test again after you change your phone or settings.
+Send a practice alert (Settings, Send a practice alert) to the people you trust before you rely on the app, and send another after you change your phone or settings.
 
 ## 3. Your licence
 
