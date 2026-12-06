@@ -40,11 +40,11 @@ Relays are public servers run by other people. They pass on your encrypted app m
 
 ### Do I get alerts when the app is closed?
 
-There is no push server, so an alert from your people reaches you while Project S.O.S is running on your phone. Keep the app running if you are expecting one.
+There is no push server. On Android, the app checks for alerts about every 15 minutes while it is closed (unless you turn that off), so one can take 15 minutes or more. On iPhone and iPad, alerts arrive when you open the app; do not count on the background check. Texts arrive either way.
 
 ### Is my alert guaranteed to arrive?
 
-No. The app is not an emergency service. If you are in danger, call your local emergency number first. Texts need mobile signal. App messages need internet and at least one working relay. A flat battery can stop everything. Before you rely on the app, tell a person you trust that you are sending a test, then send them one alert and check it reaches them.
+No. The app is not an emergency service. If you are in danger, call your local emergency number first. Texts need mobile signal. App messages need internet and at least one working relay. A flat battery can stop everything. Before you rely on the app, send a practice alert (Settings > Alerts > Send a practice alert) and check it reaches each person. It is clearly labelled PRACTICE, so nobody mistakes it for a real alert.
 
 ### Can the app record when I send an alert?
 
